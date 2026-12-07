@@ -12,7 +12,7 @@ Event-driven e-commerce platform with DDD, Kafka messaging, and choreography-bas
 - **Cart:** Server-side guest carts with HttpOnly cookies and authenticated cart merging
 - **Observability:** OpenTelemetry, Jaeger
 ---
-<a href="https://youtu.be/-p2X7TLY8EU"><img src="docs/assets/video-thumbnail.svg" alt="Watch the Microservice Online Store walkthrough" width="960"></a>
+<a href="https://youtu.be/-p2X7TLY8EU"><img src="docs/assets/screenshot.png" alt="Watch the Microservice Online Store walkthrough" width="960"></a>
 
 ## Services
 
